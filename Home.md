@@ -4,8 +4,7 @@ Welcome to the Todos App wiki!
 
 ## Todos App design documents
 
-* ### MVP feature list
-
-* ### Database schema
-
-* ### Backend routes
+* ### [MVP feature list](./MVP-feature-list)
+* ### [Database schema](./Database-schema)
+* ### [State shape](./State-shape)
+* ### [Backend routes](./Backend-routes)
